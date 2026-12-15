@@ -1,0 +1,2 @@
+﻿period,source,campaign,ga4_sessions,ga4_lead_events,leads_unique,leads_done,dashboard_sessions,dashboard_leads,match_status,hypothesis,next_check
+2026-12-01..2026-12-07,instagram,backend_guide,120,11,9,6,120,9,match,Повторная отправка формы с тем же request_id могла вызвать повторное событие generate_lead без создания второй уникальной заявки.,"Сопоставить 11 событий generate_lead с журналом отправок и request_id; проверить повторные события, дедупликацию и статусы заявок."
